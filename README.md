@@ -1,3 +1,5 @@
+
+
 $\color{#71474A}\huge\textsf{ྀི︶˚̣̣̣ ྀི◟ ͜ ◞˚̣̣̣ ྀི︶𓏴︶˚̣̣̣ ྀི◟ ͜ ◞˚̣̣̣ ྀི︶}$
 
 $\color{#71474A}\textsf{⊹ ࣪ ˖🕰️୭˚. ᵎᵎ🗝️}$
@@ -17,3 +19,5 @@ $\color{#71474A}\textsf{𝐸𝓍𝓉𝓇𝒶 : 𝐼 𝒶𝓂 𝒸𝓊𝓇𝓇�
 $\color{#71474A}\textsf{ ִֶָ𓂃 ࣪🍰 ִִ་༘}$
 
 $\color{#71474A}\huge\textsf{ྀི︶˚̣̣̣ ྀི◟ ͜ ◞˚̣̣̣ ྀི︶𓏴︶˚̣̣̣ ྀི◟ ͜ ◞˚̣̣̣ ྀི︶}$
+<img width="252" height="343" alt="Screenshot 2026-11-19 141402" src="https://github.com/user-attachments/assets/4cdff791-310a-4705-b00a-3e13e2c570d2" />
+
